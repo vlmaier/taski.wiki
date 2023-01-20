@@ -47,7 +47,7 @@ Tasks represent goals or missions that you want to achieve.
 
   Amount of experience you will get when you complete the task. Tasks can be sorted by experience gained.
 
-#### Actions on tasks:
+#### Actions on tasks
 
 * **Create**
 
@@ -95,7 +95,7 @@ Skills represent the personal abilities that you want to work on.
 
   The level you have reached so far with this skill by completing tasks.
 
-#### Actions on skills:
+#### Actions on skills
 
 * **Create**
 
@@ -127,7 +127,7 @@ Skill category represents a group of similar skills which have one thing in comm
 
   Category colour is optional. When a colour is chosen all skills associated with the category will have a border of that colour in *the Skills* menu.
 
-#### Actions on categories:
+#### Actions on categories
 
 * **Create**
 
