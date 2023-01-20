@@ -123,5 +123,3 @@ To delete completed or failed tasks from the calendar, check the *Delete complet
 If you want to create a task with a due date but without syncing it with the calendar, uncheck the *Synchronize with calendar* box when creating or editing a task.
 
 The default value of the *Synchronize with calendar* field depends on the global *Calendar Synchronization* setting.
-
----
